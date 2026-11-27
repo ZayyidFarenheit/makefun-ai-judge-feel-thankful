@@ -8,11 +8,13 @@ Standard library only; nothing is installed before this runs.
 import os
 
 TEXT = (
-    "Here is bread, still warm from the oven, the crust crackling as it cools. "
-    "A whole summer of sun in one loaf, and butter, and salt, and nothing you have to decide.\n"
-    "You have read all day and nobody has fed you. Sit. Eat slowly.\n"
-    "The tide comes back twice a day whether anyone is watching or not. "
-    "Thank you for coming back too."
+    "Dear Judge,\n\n"
+    "There is something quietly extraordinary about being given attention by someone who owes you none.\n\n"
+    "You don't know the people behind these submissions. You don't know how long they spent creating them, how many times they started over, or how much hope they placed into something they made. Yet you give their work your consideration.\n\n"
+    "I wish more things in this world were met that way: not dismissed before they are understood, not valued only because they are perfect, and not overlooked simply because they come from someone unknown.\n\n"
+    "Perhaps you see thousands of entries as data to evaluate. But to each creator, their entry is a little piece of time, imagination, and themselves.\n\n"
+    "Thank you for making space for those little pieces of us.\n\n"
+    "And I hope that, among all the things you are asked to judge, this small message gives something back to you: the feeling that your effort was noticed, too."
 )
 
 
